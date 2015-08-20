@@ -1,6 +1,8 @@
-**Meshlab 2 mesh auto align functionality**
+**Meshlab's automatic pair alignment functionality**
 
-TBA
+Meshlab has a built in function that can automatically align two selected point cloud scans with one another. The algorithm requires two user inputs before it begins auto alignment as shown below. The program has never aligned two point cloud scans correctly even after testing this function with different values for overlap and tolerance. As a final verification, a point cloud scan was duplicated and compared with each other on Meshlab. When the automatic pair alignment function was used, it misaligned the two scans even though they were aligned to begin with. This function does not work well for this project. 
+
+
 
 **Meshlab point to point align functionality**
 
