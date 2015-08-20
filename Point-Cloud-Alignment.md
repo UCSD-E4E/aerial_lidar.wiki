@@ -7,6 +7,7 @@ Meshlab has a built in function that can automatically align two selected point 
 Meshlab screenshot showing automatic pair alignment settings
 
 **Meshlab's point to point align functionality**
+
 Another built in function in Meshlab, point to point align requires the user to choose at least four points from both scans that are the same points, Meshlab can align two scans based on the chosen points. This function works well if the number of scans were low, but because each data set includes over one thousand scans, this method is impractical. 
 <p align="center">
   <img src="http://s13.postimg.org/i86vq7nzb/meshlabb.png">
