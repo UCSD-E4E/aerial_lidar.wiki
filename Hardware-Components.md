@@ -1,4 +1,4 @@
-This details all of the main electrical components used so far. The diagram below illustrates all of the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The red illustrates components that still need to be integrated into the system.
+This details all of the main electrical components used so far. The diagram below illustrates the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The red illustrates components that still need to be integrated into the system.
 <p align="center">
   <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
   <br>
