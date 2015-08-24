@@ -66,7 +66,7 @@ The second op amp is set up as a unity gain buffer (or voltage follower). This i
   [LLC website link] (https://www.sparkfun.com/products/retired/11978)
   <br>
 
-This converts the 3.3V signals from the external GPS into 5V, so that the interface box can recognize it. However, it does not function correctly. 
+This converts the 3.3V signals from the external GPS into 5V, so that the interface box can recognize it. However, it does not function correctly when connected to the LiDAR. 
 
 ####Adjustable Voltage Step-Down Converter
 <p align="center">
