@@ -25,11 +25,11 @@ Below are some results illustrating the different methods used to approach the p
   <img src="https://lh3.googleusercontent.com/DT6SkIWXnoq451qxjU1VcuPP0vqVXrqgl29cvE25ab464h7YzQIaztAHJ2zMVPmaAeWvncrGrMCUAwU=w907-h776">
   <br>
 Two consecutive scans before alignment
-<p align="center height="480" width="680"">
+<p align="center">
   <img src="https://lh3.googleusercontent.com/pd0uwx4SMG9Cg1_pYSGlKEp7lRVHRRSiBU4lZbw1BP1atp8vwjrMd_xR2vb8PivU1JF-ce7FVc4OrFg=w907-h776">
   <br>
 Alignment after using Meshlab’s point to point function
-<p align="center height="480" width="680"">
-  <img src="https://lh6.googleusercontent.com/LsEpvmU1itQXZDQcgzUU5SqZP8XDhULrljjsrl5tQk7iqy2nqc2Liu1mg6SCcBrCAv8IqbHUyWRtD2Q=w907-h776 height="480" width="680"">
+<p align="center">
+  <img src="https://lh6.googleusercontent.com/LsEpvmU1itQXZDQcgzUU5SqZP8XDhULrljjsrl5tQk7iqy2nqc2Liu1mg6SCcBrCAv8IqbHUyWRtD2Q=w907-h776">
   <br>
 Alignment after running PCL’s ICP algorithm
