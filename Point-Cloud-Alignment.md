@@ -17,3 +17,19 @@ Meshlab's point based alignment
 **PCL's Iterative Closest Point (ICP) Algorithm Alignment** 
 
 There is code available online that can take two point clouds in the .pcd file format and align them based on the icp algorithm in the pcl_ros library. This code works, but it requires constant user feedback. If the scans do not align correctly, the user has to edit the code to either adjust the sensitivity or the number of iteration the code should go through before it stops running. In terms of time consumption, this method is the best for aligning the data collected from Guatemala. For the algorithm to work, the user must first go through the individual scans and combine consecutive scans that are oriented correctly. This creates a denser point cloud scan, and it decreases the number of scans that the algorithm will have to go through. 
+
+**Point Cloud Alignment Results**
+
+Below are some results illustrating the different methods used to approach the point cloud misalignment issue. 
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/DT6SkIWXnoq451qxjU1VcuPP0vqVXrqgl29cvE25ab464h7YzQIaztAHJ2zMVPmaAeWvncrGrMCUAwU=w907-h776">
+  <br>
+Two consecutive scans before alignment
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/pd0uwx4SMG9Cg1_pYSGlKEp7lRVHRRSiBU4lZbw1BP1atp8vwjrMd_xR2vb8PivU1JF-ce7FVc4OrFg=w907-h776">
+  <br>
+Alignment after using Meshlab’s point to point function
+<p align="center">
+  <img src="https://lh6.googleusercontent.com/LsEpvmU1itQXZDQcgzUU5SqZP8XDhULrljjsrl5tQk7iqy2nqc2Liu1mg6SCcBrCAv8IqbHUyWRtD2Q=w907-h776">
+  <br>
+Alignment after running PCL’s ICP algorithm
