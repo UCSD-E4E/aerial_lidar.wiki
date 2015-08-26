@@ -1,4 +1,4 @@
-**Meshlab's automatic pair alignment functionality**
+**Meshlab's Automatic Pair Alignment Functionality**
 
 Meshlab has a built in function that can automatically align two selected point cloud scans with one another. The algorithm requires two user inputs before it begins auto alignment as shown below. The program has never aligned two point cloud scans correctly even after testing this function with different values for overlap and tolerance. As a final verification, a point cloud scan was duplicated and compared with each other on Meshlab. When the automatic pair alignment function was used, it misaligned the two scans even though they were aligned to begin with. This function does not work well for this project. 
 <p align="center">
@@ -14,6 +14,6 @@ Another built in function in Meshlab, point to point align requires the user to 
   <br>
 Meshlab's point based alignment
 
-**PCL's iterative closest point (icp) algorithm alignment** 
+**PCL's Iterative Closest Point (ICP) Algorithm Alignment** 
 
 There is code available online that can take two point clouds in the .pcd file format and align them based on the icp algorithm in the pcl_ros library. This code works, but it requires constant user feedback. If the scans do not align correctly, the user has to edit the code to either adjust the sensitivity or the number of iteration the code should go through before it stops running. In terms of time consumption, this method is the best for aligning the data collected from Guatemala. For the algorithm to work, the user must first go through the individual scans and combine consecutive scans that are oriented correctly. This creates a denser point cloud scan, and it decreases the number of scans that the algorithm will have to go through. 
