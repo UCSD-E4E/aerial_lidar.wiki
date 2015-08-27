@@ -22,14 +22,14 @@ There is code available online that can take two point clouds in the .pcd file f
 
 Below are some results illustrating the different methods used to approach the point cloud misalignment issue. 
 <p align="center">
-  <img src="https://lh3.googleusercontent.com/DT6SkIWXnoq451qxjU1VcuPP0vqVXrqgl29cvE25ab464h7YzQIaztAHJ2zMVPmaAeWvncrGrMCUAwU=w907-h776">
+  <img src="http://s4.postimg.org/ny3y9jevx/pairwise_after.png">
   <br>
 Two consecutive scans before alignment
 <p align="center">
-  <img src="https://lh3.googleusercontent.com/pd0uwx4SMG9Cg1_pYSGlKEp7lRVHRRSiBU4lZbw1BP1atp8vwjrMd_xR2vb8PivU1JF-ce7FVc4OrFg=w907-h776">
+  <img src="http://s1.postimg.org/xzsnocwsf/point_to_point.png">
   <br>
 Alignment after using Meshlab’s point to point function
 <p align="center">
-  <img src="https://lh6.googleusercontent.com/LsEpvmU1itQXZDQcgzUU5SqZP8XDhULrljjsrl5tQk7iqy2nqc2Liu1mg6SCcBrCAv8IqbHUyWRtD2Q=w907-h776">
+  <img src="http://s27.postimg.org/c19qel89f/pairwise_before.png">
   <br>
 Alignment after running PCL’s ICP algorithm
