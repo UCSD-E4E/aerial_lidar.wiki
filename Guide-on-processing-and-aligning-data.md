@@ -37,3 +37,19 @@ _At this point, you should have a folder of .pcd files named after the scan's ti
  * The purpose of this is so we can conveniently locate a specific scan
 * Step 5: Run the shell script "pcd2ply.sh"
  * This script converts every .pcd file in a folder to a .ply file format
+
+**Auto align point cloud scans using tuto_pairwise_incremental_registration** <br>
+_The pairwise_incremental_registration code only supports .pcd files_
+* Step 1: Copy the files pairwise_incremental_registration.cpp and CMakeLists.txt into a folder called tuto-pairwise
+* Step 2: Compile the code 
+* Step 3: Run the code using ./pairwise_incremental_registration pointcloudscan1.pcd pointcloudscan2.pcd
+ * The code will align pointcloudscan1.pcd with pointcloudscan2.pcd
+ * Once complete, the program will output the new point cloud as 1.pcd
+ * Be sure to rename the file or the file will be overwritten the next time the registration is used
+ * In the C++ code, there are 2 areas where the parameters can be changed to improve the registration.
+  * leaf size can be made smaller to improve precision, but the registration will run longer
+  * If the leaf size is too big, the point clouds will not align itself
+  * Iteration can also be changed to set the number of iterations the code will run
+  * A bigger iteration will result in a better aligned point cloud, but it will run longer
+  * Iteration set at 99 even though some scans don't require this many iteration. Saves time by not having to recompile the code every time.
+  * Depending on the scans, these parameters may be edited to ensure a better alignment
