@@ -53,3 +53,5 @@ _The pairwise_incremental_registration code only supports .pcd files_
   * A bigger iteration will result in a better aligned point cloud, but it will run longer
   * Iteration set at 99 even though some scans don't require this many iteration. Saves time by not having to recompile the code every time.
   * Depending on the scans, these parameters may be edited to ensure a better alignment
+
+_For a complete guide on how the pairwise_incremental_registration works, refer to the link: http://pointclouds.org/documentation/tutorials/pairwise_incremental_registration.php_
