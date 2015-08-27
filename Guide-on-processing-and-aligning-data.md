@@ -55,4 +55,4 @@ _The pairwise_incremental_registration code only supports .pcd files_
   * Depending on the scans, these parameters may be edited to ensure a better alignment
 
 _For a complete guide on how the pairwise_incremental_registration works, refer to the 
-[http://pointclouds.org/documentation/tutorials/pairwise_incremental_registration.php (link):_
+[http://pointclouds.org/documentation/tutorials/pairwise_incremental_registration.php](link):_
