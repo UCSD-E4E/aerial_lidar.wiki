@@ -2,10 +2,10 @@ These diagrams illustrate the power and data flow of the current hardware compon
 
 Note: The 7.70V power supply can be easily adapted to an adjustable step-down converter and attached to a battery. The only reason we did not use one here is that there was not another in the lab. 
 <p align="center">
-  <img src="http://s22.postimg.org/ldic0a5xd/Lidar_Hardware_data_Updated_Page_1.png" height="580" width="880">
+  <img src="http://s1.postimg.org/nnbwgrdfz/Lidar_Hardware_data_Final_Page_1.png" height="580" width="880">
   <br>
 <p align="center">
-  <img src="http://s22.postimg.org/662cfxe2p/Lidar_Hardware_power_Updated_Page_1.png" height="580" width="880">
+  <img src="http://s1.postimg.org/egtlth87j/Lidar_Hardware_power_Final_Page_1.png" height="580" width="880">
   <br>
 
 ####External GPS
