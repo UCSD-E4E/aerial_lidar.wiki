@@ -7,12 +7,12 @@ The most updated system configuration is shown below:
 
 An intermediate configuration: 
 <p align="center">
-  <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="780">
+  <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
   <br>
 
 The original configuration:
 <p align="center">
-  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="780">
+  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="880">
   <br>
 
 ####LiDAR
