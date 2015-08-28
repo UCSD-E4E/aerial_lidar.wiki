@@ -1,5 +1,5 @@
 **How to Connect the Minnowboard to a Monitor**
-* Note: You may need to press "I" (to Ignore) at some point during this tutorial to continue. make sure you use the minnowboard keyboard to do this
+* Note: You may need to press "I" (to Ignore) at some point during this tutorial to continue. Make sure you use the minnowboard keyboard to do this.
 * Step 1: Attach monitor and keyboard to the minnowboard
 * Step 2: Open terminal to set up a sudo screen
  * For a Mac
