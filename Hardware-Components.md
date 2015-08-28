@@ -87,6 +87,15 @@ Three are currently used in the system - 2.7V, 5V, and 12V converters. As shown 
 
 The INS is composed of both an IMU and GPS. Once this is integrated correctly, both the orientation and position data will automatically have the same timestamp, making post-processing the images to be much easier.  
 
+####Garmin GPS
+<p align="center">
+  <img src= "http://www.gpsnation.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/0/8/08be6088-6e55-426b-97ee-f7007476c1f9.jpg" height="450" width"350">
+  <br>
+[Garmin User Manual] (http://www.sput.nl/time/425_TechnicalSpecification.pdf)
+  <br>
+
+This GPS can be used in place of the RS232 converter, the connecting GPS, 2.7V converter, and 5V converter. 
+
 ####Non-inverting Op Amp and Buffer Circuit
 <p align="center">
   <img src="http://s10.postimg.org/l9qww7xy1/IMG_2454.png" height="450" width="350">
