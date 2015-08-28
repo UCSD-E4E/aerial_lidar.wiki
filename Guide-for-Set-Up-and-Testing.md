@@ -29,16 +29,31 @@
  * 2nd channel - red PPS cable and ground for the GPS Pulse signal (this is the time pulse)   
 * Step 2: Attach ethernet to your computer and interface box
 * Step 3: Turn lidar on
+ * The scope should look like this
+<p align="center">
+  <img src="http://s24.postimg.org/ejffq42v9/TEK0000.png">
+  <br>
 * Step 4: Open Velodyne's VeloView
 * Step 5: Click on sensor stream icon
  * Select VLP-16 model
+<p align="center">
+  <img src="http://s28.postimg.org/5nrb42zi5/Sensor_Config_shot.png">
+  <br>
 * Step 6: A window should pop up
  * Click 'allow' to connect to lidar
  * If you select 'deny', the program will not see attached lidar
  * If it's working correctly, a 3D image should be visible
+<p align="center">
+  <img src="http://s28.postimg.org/wbib07uwt/allow_deny_shot.png">
+  <br>
 * Step 7: Click on spreadsheet icon to see incoming data
- * Wait a few minutes
-* Step 8: Pause incoming datastream
+<p align="center">
+  <img src="http://s28.postimg.org/v7y6o9a9p/spreadsheet_shot.png">
+  <br>
+* Step 8: Pause incoming datastream, shown below
+<p align="center">
+  <img src="http://s28.postimg.org/xf2fc6fjx/timestamp_shot.png">
+  <br>
 * Step 9: Record corresponding minute number (make sure it's not on the hour, this could lead to falsely correct readings)
 * Step 10: From the timestamp column of the spreadsheet, choose the most recent data log
  * This number is in microseconds
