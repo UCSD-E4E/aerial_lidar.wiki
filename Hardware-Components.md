@@ -1,4 +1,4 @@
-This details all of the main electrical components used so far. The diagram below illustrates the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The red illustrates components that still need to be integrated into the system.
+This details all of the main electrical components used so far. The diagram below illustrates the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The blue indicates systems that are partially incorporated. The red illustrates components that still need to be integrated into the system.
 <p align="center">
   <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
   <br>
@@ -44,6 +44,37 @@ The Pixhawk autopilot logs GPS and IMU data just as it did when it flew on the o
 
 The external GPS provides the timestamp necessary to specifically categorize each of the LiDAR’s data points. It must be synchronized with the interface box through the PPS cable using 5V logic and the NMEA protocol sentence $GPRMC. Unfortunately, there is still a synchronization issue with our GPS. It is currently set up using transistor-transistor logic with a unipolar output signal. The output signals for the PPS cable are set up for UART serial communication. 
 
+####RS232 Converter
+<p align="center">
+  <img src="http://www.karlssonrobotics.com/cart/prodimages/11189-01.jpg" height="350" width="400">
+  <br>
+ [3232EB datasheet] (http://cdn.sparkfun.com/datasheets/Components/General%20IC/SP3232EBCA-L.pdf)
+  <br>
+ [RS232 Converter schematic] (https://cdn.sparkfun.com/datasheets/BreakoutBoards/MAX3232_Breakout_v11.pdf)
+  <br> 
+  [RS232 Converter website link] (https://www.sparkfun.com/products/11189)
+  <br>
+
+This part converts the serial data signal (the white cable or GPS Receive) from transistor-transistor logic (unipolar) to the RS232 format (polar), that way the interface box can recognize it. 
+
+####Adjustable Voltage Step-Down Converter
+<p align="center">
+  <img src="http://www.elecfreaks.com/store/images/product_images/Breakout/BK_DC-DC_01.jpg" height="300" width="450">
+  <br>
+
+Three are currently used in the system - 2.7V, 5V, and 12V converters. As shown in the (final) flow chart above, these regulators supply the external GPS, RS232 converter, and interface box with adequate power.    
+
+####External INS
+<p align="center">
+  <img src="http://www.unmannedsystemstechnology.com/wp-content/uploads/2013/01/VN-200-Rugged-Inertial-Navigation-System.gif" height="300" width="325">
+  <br>
+  [INS Product Overview] (http://www.unmannedsystemstechnology.com/wp-content/uploads/2013/12/VN-300-Product-Brief.pdf)
+  <br>
+  [INS User Manual] (http://www.vectornav.com/docs/default-source/documentation/vn-300-documentation/vn-300-user-manual-(um005).pdf?sfvrsn=6)
+ <br>
+
+The INS is composed of both an IMU and GPS. Once this is integrated correctly, both the orientation and position data will automatically have the same timestamp, making post-processing the images to be much easier.  
+
 ####Non-inverting Op Amp and Buffer Circuit
 <p align="center">
   <img src="http://s10.postimg.org/l9qww7xy1/IMG_2454.png" height="450" width="350">
@@ -52,6 +83,8 @@ The external GPS provides the timestamp necessary to specifically categorize eac
   <br>
   [LM386 datasheet] (http://www.ti.com/lit/ds/symlink/lm386.pdf)
   <br>
+
+Note: This circuitry is no longer required, the RS232 converter solved the problem that this was attempting to fix.
 
 The non-inverting op amp increases the output voltage to a consistent 5.6 volts, if the supply voltage is high enough. The ideal supply voltage is 7.70V, for this causes the output voltages from the buffers to be 5.0-5.3 volts. The resistors used are 10 kOhms and 1 kOhm, for an expected gain of 1.1 (1+1,000/10,000).
 
@@ -66,22 +99,7 @@ The second op amp is set up as a unity gain buffer (or voltage follower). This i
   [LLC website link] (https://www.sparkfun.com/products/retired/11978)
   <br>
 
+Note: This part is no longer required, since the RS232 converter outputs signals at 5V logic.
+
 This converts the 3.3V signals from the external GPS into 5V, so that the interface box can recognize it. However, it does not function correctly when connected to the LiDAR. 
 
-####Adjustable Voltage Step-Down Converter
-<p align="center">
-  <img src="http://www.elecfreaks.com/store/images/product_images/Breakout/BK_DC-DC_01.jpg" height="300" width="450">
-  <br>
-
-Three are currently used in the system - 3.3V, 5V, and 12V converters. As shown in the flow chart above, these regulators supply the external GPS, level converter, and interface box with adequate power.    
-
-####External INS
-<p align="center">
-  <img src="http://www.unmannedsystemstechnology.com/wp-content/uploads/2013/01/VN-200-Rugged-Inertial-Navigation-System.gif" height="300" width="325">
-  <br>
-  [INS Product Overview] (http://www.unmannedsystemstechnology.com/wp-content/uploads/2013/12/VN-300-Product-Brief.pdf)
-  <br>
-  [INS User Manual] (http://www.vectornav.com/docs/default-source/documentation/vn-300-documentation/vn-300-user-manual-(um005).pdf?sfvrsn=6)
- <br>
-
-The INS is composed of both an IMU and GPS. Once this is integrated correctly, both the orientation and position data will automatically have the same timestamp, making post-processing the images to be much easier.  
