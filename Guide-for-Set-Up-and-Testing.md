@@ -56,4 +56,4 @@
  * Select the correct COM port and set baud rate to 460,800
 * Step 4: Under Properties, set 'LLA' as the data output under the INS heading 
 * Step 5: Walk around outside to obtain GPS fix
-* Step 6: Open terminal and run 'n300.py' file to see data output
+* Step 6: Open terminal and run 'vn300.py' file to see data output
