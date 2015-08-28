@@ -2,17 +2,17 @@ This details all of the main electrical components used so far. The diagram belo
 
 The most updated system configuration is shown below:
 <p align="center">
-  <img src="http://s1.postimg.org/4814nnk5r/Lidar_Hardware_Final_Page_1.png" height="580" width="880">
+  <img src="http://s1.postimg.org/4814nnk5r/Lidar_Hardware_Final_Page_1.png" height="580" width="780">
   <br>
 
 An intermediate configuration: 
 <p align="center">
-  <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
+  <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="780">
   <br>
 
 The original configuration:
 <p align="center">
-  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="880">
+  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="780">
   <br>
 
 ####LiDAR
