@@ -1,6 +1,18 @@
 This details all of the main electrical components used so far. The diagram below illustrates the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The blue indicates systems that are partially incorporated. The red illustrates components that still need to be integrated into the system.
+
+The most updated system configuration is shown below:
+<p align="center">
+  <img src="http://s1.postimg.org/4814nnk5r/Lidar_Hardware_Final_Page_1.png" height="580" width="880">
+  <br>
+
+An intermediate configuration: 
 <p align="center">
   <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
+  <br>
+
+The original configuration:
+<p align="center">
+  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="880">
   <br>
 
 ####LiDAR
@@ -102,4 +114,3 @@ The second op amp is set up as a unity gain buffer (or voltage follower). This i
 Note: This part is no longer required, since the RS232 converter outputs signals at 5V logic.
 
 This converts the 3.3V signals from the external GPS into 5V, so that the interface box can recognize it. However, it does not function correctly when connected to the LiDAR. 
-
