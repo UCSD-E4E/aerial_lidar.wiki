@@ -32,7 +32,7 @@ The LiDAR (Light Detection and Ranging) pictured above is Velodyne’s VLP-16 mo
 
 As the name suggests, the interface box acts as the interface between an external GPS/INS and the LiDAR. It requires an operating voltage between 9-32V. To attach an external system a PPS cable must be added. This is composed of three output cables – ground (black cable), GPS Pulse (red) and GPS Receive (white). 
 
-####Minnowboard
+####Minnowboard Max
 <p align="center">
 <img src="http://wiki.minnowboard.org/images/thumb/1/14/MinnowBoardMAX-A2-top.png/510px-MinnowBoardMAX-A2-top.png">
   <br>
