@@ -8,12 +8,7 @@ The first step towards analyzing the orientation data is to be able to extract t
 
 **MATLAB analysis of IMU data**
 
-The IMU data is given in quaternion coordinates. For a better interpretation we converted it to Euler angles using the Matlab function quat2angle(). Euler angles gives us the pitch, roll and yaw rotation angles in an airplane, as shown below. 
-
-<p align="center">
-<br>
-  <img src="https://yaronvazanadotcom.files.wordpress.com/2015/01/yawptchroll.gif?w=595&h=473">                        
-Roll, pitch, and yaw angles determine the orientation of the octo-coptor
+The IMU data is given in quaternion coordinates. For a better interpretation we converted it to Euler angles using the Matlab function quat2angle(). Euler angles gives us the pitch, roll and yaw rotation angles in an airplane.  See the [wiki article](https://en.wikipedia.org/wiki/Aircraft_principal_axes) for a more in depth discussion of the aircraft principal axes.
 
 Looking at the LiDAR as our airplane, and our IMU data as the orientation of this airplane, and recording that, what we are looking for here is the angulation of the LiDAR in relation with the ground. We can easily see that the angulation of the roll axis can tell us exactly this angulation with respect to the ground (at least at the beginning, while the LiDAR is flying straight and not curving).
 
