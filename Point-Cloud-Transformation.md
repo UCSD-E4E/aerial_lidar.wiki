@@ -1,6 +1,6 @@
 The Puck VLP-16 LiDAR assumes it is oriented as shown below.
 <p align="center">
-  <img src="http://s29.postimg.org/5cizv2y53/Puck_Orientation.jpg height="480" width="480"">
+  <img src="https://s29.postimg.org/5cizv2y53/Puck_Orientation.jpg height="480" width="480"">
   <br>
 Velodyne Puck VLP-16 LiDAR’s innate orientation
 
