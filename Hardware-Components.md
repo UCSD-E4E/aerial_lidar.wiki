@@ -2,17 +2,17 @@ This details all of the main electrical components used so far. The diagram belo
 
 The most updated system configuration is shown below:
 <p align="center">
-  <img src="http://s1.postimg.org/4814nnk5r/Lidar_Hardware_Final_Page_1.png" height="580" width="880">
+  <img src="https://s1.postimg.org/4814nnk5r/Lidar_Hardware_Final_Page_1.png" height="580" width="880">
   <br>
 
 An intermediate configuration: 
 <p align="center">
-  <img src="http://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
+  <img src="https://s22.postimg.org/q1ybvgv41/Lidar_Hardware_Updated_Page_1.png" height="580" width="880">
   <br>
 
 The original configuration:
 <p align="center">
-  <img src="http://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="880">
+  <img src="https://s2.postimg.org/otmif3bzd/Lidar_Hardware_Page_1.png" height="580" width="880">
   <br>
 
 ####LiDAR
@@ -26,7 +26,7 @@ The LiDAR (Light Detection and Ranging) pictured above is Velodyne’s VLP-16 mo
 
 ####Interface Box
 <p align="center">
-<img src="http://s17.postimg.org/ul2y3mva7/Screen_Shot_2015_08_20_at_1_26_39_PM.png"height="420" width="420">
+<img src="https://s17.postimg.org/ul2y3mva7/Screen_Shot_2015_08_20_at_1_26_39_PM.png"height="420" width="420">
   <br>
 [Using the VLP-16 Interface Box](http://www.slideshare.net/BrettJohnson1/hdl32-e-vlp16interfaceboxv1)
 
@@ -49,7 +49,7 @@ The Pixhawk autopilot logs GPS and IMU data just as it did when it flew on the o
 
 ####External GPS Unit
 <p align="center">
-  <img src="http://s1.postimg.org/5cec0txr3/IMG_2450.png" height="375" width="400">
+  <img src="https://s1.postimg.org/5cec0txr3/IMG_2450.png" height="375" width="400">
   <br>
 [u-blox 6 GPS Receiver Datasheet] (https://www2.u-blox.com/images/downloads/Product_Docs/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf)
   <br>
@@ -98,7 +98,7 @@ This GPS can be used in place of the RS232 converter, the connecting GPS, 2.7V c
 
 ####Non-inverting Op Amp and Buffer Circuit
 <p align="center">
-  <img src="http://s10.postimg.org/l9qww7xy1/IMG_2454.png" height="450" width="350">
+  <img src="https://s10.postimg.org/l9qww7xy1/IMG_2454.png" height="450" width="350">
   <br>
   [LM124 datasheet](http://www.ti.com/lit/ds/symlink/lm124-n.pdf)
   <br>
