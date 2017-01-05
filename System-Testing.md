@@ -1,10 +1,10 @@
 These diagrams illustrate the power and data flow of the current hardware components – both operational and nonoperational. The green denotes successfully added or reattached parts (since its removal from the octocopter). The blue indicates systems that are partially incorporated. The red illustrates components that still need to be integrated into the system. 
  
 <p align="center">
-  <img src="http://s1.postimg.org/nnbwgrdfz/Lidar_Hardware_data_Final_Page_1.png" height="580" width="880">
+  <img src="https://s1.postimg.org/nnbwgrdfz/Lidar_Hardware_data_Final_Page_1.png" height="580" width="880">
   <br>
 <p align="center">
-  <img src="http://s1.postimg.org/egtlth87j/Lidar_Hardware_power_Final_Page_1.png" height="580" width="880">
+  <img src="https://s1.postimg.org/egtlth87j/Lidar_Hardware_power_Final_Page_1.png" height="580" width="880">
   <br>
 
 ####External GPS
